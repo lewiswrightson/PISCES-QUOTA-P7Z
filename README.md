@@ -28,29 +28,29 @@ The traits were designed to be turned on in sequence from 1 to 3. Settings for n
 
 _No Traits (no Southenrn Ocean traits) namelist settings_
 
-ChlPSU_dt2 = 860.8316   ! Chl per PSU
-damageswitch = 0        ! Photodamage of SO diatoms (1 = on, 0 = off)
-photinh = 0.010         ! Photoinhibition Constant
-qfdtopt = 12.E-6        ! Optimal Fe quota of SO diatoms (12.E-6 = standard, 6.E-6 = SO diatom adaptation following Strzepek et al. 2019)
-pislopedt = 5           ! P-I slope for SO diatoms (5 = standard, 6 = low light adapted) 
-PPRdt = 0               ! Proteorhodopsin constant: 0 = No PPR and 0.015 = up to 30% 
-repairswitch = 0        ! Repair of Photosystem by Southern Ocean diatoms (1 = on, 0 = off)
+ChlPSU_dt2 = 860.8316   ! Chl per PSU  
+damageswitch = 0        ! Photodamage of SO diatoms (1 = on, 0 = off)  
+photinh = 0.010         ! Photoinhibition Constant  
+qfdtopt = 12.E-6        ! Optimal Fe quota of SO diatoms (12.E-6 = standard, 6.E-6 = SO diatom adaptation following Strzepek et al. 2019)  
+pislopedt = 5           ! P-I slope for SO diatoms (5 = standard, 6 = low light adapted)   
+PPRdt = 0               ! Proteorhodopsin constant: 0 = No PPR and 0.015 = up to 30%   
+repairswitch = 0        ! Repair of Photosystem by Southern Ocean diatoms (1 = on, 0 = off)  
 
 _1. Large Photosynthetic Antenna namelist settings_
 
-ChlPSU_dt2 = 2000 ! Chl per PSU SO diatoms 
-damageswitch = 1 ! Photodamage of SO diatoms (1 = on, 0 = off) 
-photoinh = 0.010 ! Photoinhibition Constant 
-qfdtopt = 6.E-6 ! Optimal Fe quota of SO diatoms (12.E-6 = Standard, 6.E-6 = SO diatom following Strzepek et al. 2019)
-pislopedt = 6 ! P-I slope for SO diatoms (5 = standard, 6 = low light adapted)
+ChlPSU_dt2 = 2000 ! Chl per PSU SO diatoms   
+damageswitch = 1 ! Photodamage of SO diatoms (1 = on, 0 = off)   
+photoinh = 0.010 ! Photoinhibition Constant   
+qfdtopt = 6.E-6 ! Optimal Fe quota of SO diatoms (12.E-6 = Standard, 6.E-6 = SO diatom following Strzepek et al. 2019)  
+pislopedt = 6 ! P-I slope for SO diatoms (5 = standard, 6 = low light adapted)  
 
 _2. Proton-pumping Rhodopsin (PPR) namelist settings_
 
-PPRdt      = 0.015     ! Proteorhodopsin constant: 0 = No PPR and 0.015 = up to 30% increase in growth! following Strauss et al., 2023
+PPRdt      = 0.015     ! Proteorhodopsin constant: 0 = No PPR and 0.015 = up to 30% increase in growth! following Strauss et al., 2023  
 
 _3. Photosystem Repair namelist settings_
 
-repairswitch = 1  ! Repair of Photosystem by Southern Ocean diatoms (1 = on, 0 = off)
+repairswitch = 1  ! Repair of Photosystem by Southern Ocean diatoms (1 = on, 0 = off)  
 
 ### Installing: 
 
